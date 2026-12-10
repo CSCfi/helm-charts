@@ -1822,6 +1822,17 @@ entries:
     version: 2.0.0
   rstudio:
   - apiVersion: v2
+    created: "2026-12-10T08:44:22.773225853Z"
+    description: RStudio Helm Chart for Rahti platform Link to the repo https://github.com/CSCfi/helm-charts
+    digest: 0b0390e69700a40c8ee4617c119b3e2e8993f31d55c7ca094663802790a90971
+    icon: https://upload.wikimedia.org/wikipedia/commons/0/0e/Eo_circle_light-blue_white_letter-r.svg
+    name: rstudio
+    sources:
+    - https://github.com/CSCfi/helm-charts
+    urls:
+    - https://github.com/CSCfi/helm-charts/releases/download/rstudio-1.2.7/rstudio-1.2.7.tgz
+    version: 1.2.7
+  - apiVersion: v2
     created: "2026-11-20T10:17:48.926220412Z"
     description: RStudio Helm Chart for Rahti platform Link to the repo https://github.com/CSCfi/helm-charts
     digest: 9effd7130f7763453899e0d17c73bc4d838206dcd7c2b755efbef316e8919711
@@ -1917,4 +1928,4 @@ entries:
     urls:
     - https://github.com/CSCfi/helm-charts/releases/download/spark-2.0.0/spark-2.0.0.tgz
     version: 2.0.0
-generated: "2026-11-20T10:17:48.926331383Z"
+generated: "2026-12-10T08:44:22.773335518Z"
