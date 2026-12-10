@@ -3,6 +3,13 @@ openshift:
 
 appName: csc-rstudio-shiny
 
+livenessProbe:
+  timeoutSeconds: 5
+  failureThreshold: 3   
+readinessProbe:
+  timeoutSeconds: 5
+  failureThreshold: 2
+
 rstudio:
   podSecurityContext: {}
   containerSecurityContext:

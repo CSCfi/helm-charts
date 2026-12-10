@@ -18,6 +18,46 @@
             },
             "type": "object"
         },
+        "livenessProbe": {
+            "properties": {
+                "failureThreshold": {
+                    "default": 3,
+                    "description": "Consecutive failed checks before the container is restarted.",
+                    "minimum": 1,
+                    "title": "Failure threshold",
+                    "type": "integer"
+                },
+                "timeoutSeconds": {
+                    "default": 5,
+                    "description": "Seconds the health check of RStudio and Shiny may take before it fails.",
+                    "minimum": 1,
+                    "title": "Timeout (seconds)",
+                    "type": "integer"
+                }
+            },
+            "title": "Liveness probe",
+            "type": "object"
+        },
+        "readinessProbe": {
+            "properties": {
+                "failureThreshold": {
+                    "default": 2,
+                    "description": "Consecutive failed checks before the container is removed from the Service.",
+                    "minimum": 1,
+                    "title": "Failure threshold",
+                    "type": "integer"
+                },
+                "timeoutSeconds": {
+                    "default": 5,
+                    "description": "Seconds the health check of RStudio and Shiny may take before it fails.",
+                    "minimum": 1,
+                    "title": "Timeout (seconds)",
+                    "type": "integer"
+                }
+            },
+            "title": "Readiness probe",
+            "type": "object"
+        },
         "openshift": {
             "properties": {
                 "enabled": {
