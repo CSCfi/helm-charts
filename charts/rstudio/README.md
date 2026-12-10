@@ -40,6 +40,11 @@ helm upgrade --install rstudio . -f {custom_values.yaml}
 | `buildConfig.gitRepoUri`               | Uri of the GitHub repo where the `Dockerfile` is located      | `https://github.com/CSCfi/helm-charts.git`                   |
 | `buildConfig.gitBranch`                | Branch of the GitHub repo                                     | `main`                                                       |
 | `buildConfig.contextDir`               | Context directory for the build                               | `charts/rstudio/source`                                      |
+| `livenessProbe.timeoutSeconds`        | Seconds the health check may take before the liveness probe fails | `5` |
+| `livenessProbe.failureThreshold`      | Failed liveness checks in a row before the container is restarted  | `3` |
+| `readinessProbe.timeoutSeconds`       | Seconds the health check may take before the readiness probe fails | `5` |
+| `readinessProbe.failureThreshold`     | Failed readiness checks in a row before the pod stops receiving traffic | `2` |
+  
 
 ### Rstudio parameters
 
